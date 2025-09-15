@@ -3,6 +3,8 @@ import Triloe from './Triloe/Triloe'
 import Marketting from './Marketting/Marketting'
 import Pricing from './Pricing/Pricing'
 import Creators from './Creators/Creators'
+import DemoSection from './Demo/Demo'
+import Solutions from './Solutions/Solutions'
 
 const App = () => {
   return (
@@ -11,6 +13,8 @@ const App = () => {
       <Marketting />
       <Pricing />
       <Creators />
+      <DemoSection />
+      <Solutions />
     </div>
   )
 }
